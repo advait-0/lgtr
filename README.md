@@ -1,5 +1,9 @@
 # LGTR
 
+<p align="center">
+  <img src="docs/screenshots/logo.png" alt="LGTR" width="160">
+</p>
+
 Looks Good To Remote is an independent wireless remote for LG NetCast TVs from about 2009–2014.
 
 The phone and the TV stay on the same Wi-Fi. The app finds the set, pairs with the 6-digit code the TV shows, and then sends keys over the NetCast remote connection.

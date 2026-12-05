@@ -533,7 +533,7 @@ data class UiState(
     val devices: List<FoundTv> = emptyList(),
     val scanning: Boolean = false,
     val screen: Screen = Screen.Scan,
-    val message: String = "The phone and the 2012 TV have to be on the same Wi-Fi.",
+    val message: String = "The phone and the TV have to be on the same Wi-Fi.",
     val code: String = "",
     val saved: TvStore.SavedTv? = null,
     val needsReconnect: Boolean = false,
